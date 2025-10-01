@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(learning.jpeg);
+  height: 100%;
+  margin: 0; /* Ensure no default margin is added */
+  background-repeat: no-repeat;
+  background-size: cover; /* This will make the image cover the entire background */
+  background-position: center; /* Center the image if it is larger than the viewport */
+}
+
+header {
+  background-color: beige;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bolder;
+  text-align: center;
+  justify-content: center;
+  color: purple;
+  padding: 10px;
+}
+
+header li {
+  background-color: cadetblue;
+  justify-content: space-between;
+  list-style: none;
+  display: inline-block;
+  box-sizing: border-box;
+  border-radius: 8px 8px 8px 8px;
+  overflow: hidden;
+  transition: width 0.75s ease;
+  margin: 9px;
+  padding: 9px;
+  text-align: center;
+}
+
+h1 {
+  background-color: aqua;
+  text-align: center;
+  font-size: xx-large;
+  border-radius: 7.5px;
+  height: 50px;
+  width: 200;
+  overflow: hidden;
+}
+
+p {
+  text-align: center;
+  font-family: fantasy;
+  font-display: fallback;
+  gap: 20px;
+}
+
+img {
+  display: block;
+  margin: 0 auto;
+  background: none;
+}
+
+h2 {
+  font-size: xx-large;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  background-color: #007bff;
+}
+
+li {
+  text-align: center;
+  margin-top: 10px;
+  text-decoration: none;
+  font-family: Arial, Helvet ica, sans-serif;
+  font-size: 20px;
+  font-display: fallback;
+}
+
+.contact-box {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #74eb, #acb6e5);
+  color: #fff;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  align-items: center;
+}
+
+h3 {
+  font-size: xx-large;
+  background-color: #28a745;
+  text-align: center;
+  margin-top: 50px;
+  gap: 10px;
+}
+
+.contact-box h3 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #fff;
+}
+
+.contact-box input .contact-box textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #f9f9f9;
+  resize: none;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+  border-color: #007bff;
+  background-color: #fff;
+}
+
+.contact-box textarea {
+  height: 75px;
+  width: 300px;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.contact-box input {
+  height: 30px;
+  width: 250px;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+.contact-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #333;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-box button:hover {
+  background: #555;
+  transform: translateY(-2px);
+}
+
+.contact-box button:active {
+  background-color: #003f7f;
+  transform: translateY(0);
+}
+
+.contact-box button:nth-child(2) {
+  background-color: #28a745;
+}
+
+.contact-box button:nth-child(2):hover {
+  background-color: #218838;
+}
+
+.contact-box button:nth-child(2):active {
+  background-color: #1e7e34;
+}
+
+.contact-box label {
+  font-size: 20px;
+  margin-bottom: 19px;
+  text-align: left;
+  display: block;
+}
+
+.contact-box .form-container input,
+.contact-box .form-container textarea {
+  padding: 16px;
+  font-size: 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.contact-box .form-container input:focus,
+.contact-box .form-container textarea:focus {
+  border: 1px solid #007bff;
+}
+
+.contact-box .form-container button {
+  width: 100%;
+  padding: 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
